@@ -32,6 +32,7 @@ class MainActivity : ComponentActivity() {
             Sentry.captureException(e)
           }
         }
+        Sentry.setTag("", "")
         Sentry.logger().info("very longlong log very longlong log very longlong log very longlong logvery longlong logvery longlong log very longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong log very longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong logvery longlong log")
 
 //        lifecycleScope.launch {
